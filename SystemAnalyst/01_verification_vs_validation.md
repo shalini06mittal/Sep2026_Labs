@@ -173,6 +173,8 @@ Verification is strongest in the **early and middle phases**, where documents an
                                 \____________/
 ```
 
+![Alt text describing the image](01_vmodel.jpg)
+
 ### Phase-by-Phase Mapping
 
 | SDLC Phase | Activity | Type |
