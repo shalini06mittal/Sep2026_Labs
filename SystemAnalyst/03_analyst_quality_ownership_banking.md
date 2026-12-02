@@ -351,7 +351,6 @@ A **quality status story** takes the numbers and turns them into a clear message
 | Quality status story and go/no-go recommendation | Supports both |
 
 ---
-
 ## Key Takeaways
 
 1. **Testable requirements come first.** If a requirement can't be tested, it can't be proven done.
